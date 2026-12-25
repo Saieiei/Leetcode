@@ -10,16 +10,18 @@
  */
 class Solution {
 public:
-//we can solve this using slow and fast approach in 1 go, or if u want u can find out the length and then proceed
     ListNode* middleNode(ListNode* head) {
-        ListNode* slowPointer = head;
-        ListNode* fastPointer = head;
-
-        while (fastPointer != nullptr && fastPointer->next != nullptr) {
-            slowPointer = slowPointer->next;
-            fastPointer = fastPointer->next->next;
+        //slow and fast pointer 
+        //slow goes 1 step and fast goes 2 step at a time
+        //with this method we can have more control over the middle
+        ListNode* dummy = new ListNode(0);
+        dummy->next = head;
+        ListNode* slow = dummy;
+        ListNode* fast = dummy;
+        while(fast->next && fast->next->next){
+            slow = slow->next;
+            fast = fast->next->next;
         }
-
-        return slowPointer;
+        return slow->next;
     }
 };
