@@ -1437,4 +1437,8 @@ https://leetcode.com/u/saiei/
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Saieiei/Leetcode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0239-sliding-window-maximum](https://github.com/Saieiei/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
+## Quicksort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0056-merge-intervals](https://github.com/Saieiei/Leetcode/tree/main/0056-merge-intervals/) | Medium |
 <!---LeetCode Topics End-->
