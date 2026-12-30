@@ -2,7 +2,7 @@ class Solution {
 public:
     int reverse(int x) {
 
-        //INT_MAX = 21474836347
+        //INT_MAX = 2147483647
         //INT_MIN = -2147483648
 
         int ans = 0;
